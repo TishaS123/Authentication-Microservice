@@ -1,0 +1,25 @@
+server:
+ port: 8001
+
+spring:
+ datasource:
+  username: root
+  password: root
+  url: jdbc:mysql://localhost:3306/railway?createDatabaseIfNotExist=true
+  driver-class-name: com.mysql.cj.jdbc.Driver
+ jpa:
+  hibernate:
+   ddl-auto: update
+   show-sql: true
+
+jwt:
+ secret.key:12345678901234567890123456789012
+ 
+eureka:
+ client:
+  fetch-registry: true
+  register-with-eureka: true
+  service-url:
+   defaultZone: http://localhost:8761/eureka/
+ instance:
+  hostname: localhost
